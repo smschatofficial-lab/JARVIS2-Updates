@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "versionCode": 100,
+  "releaseNotes": [
+    "JARVIS 2 Version 1.0",
+    "New AI features",
+    "Voice improvements",
+    "Performance and UI improvements"
+  ],
+  "apkUrl": "https://github.com/smschatofficial-lab/JARVIS2-Updates/releases/download/v1.0/JARVIS2-v1.0.apk",
+  "apkSize": 0,
+  "sha256": ""
+}
