@@ -1,13 +1,11 @@
 {
-  "version": "1.0",
+  "packageName": "com.jarvis2.assistant",
+  "versionName": "1.0",
   "versionCode": 100,
-  "releaseNotes": [
-    "JARVIS 2 Version 1.0",
-    "New AI features",
-    "Voice improvements",
-    "Performance and UI improvements"
-  ],
+  "releaseDate": "2026-12-26",
+  "apkSize": "9.53 MB",
+  "apkSizeBytes": 9990793,
   "apkUrl": "https://github.com/smschatofficial-lab/JARVIS2-Updates/releases/download/v1.0/JARVIS2-v1.0.apk",
-  "apkSize": 0,
-  "sha256": ""
+  "sha256": "d9e681ac6d31db8b77969cc45bd7c5042bc35e03e5c89efa169b906752d0e360",
+  "changelog": "JARVIS 2 Version 1.0. Updated application version, retained existing features, and prepared the APK for OTA distribution."
 }
